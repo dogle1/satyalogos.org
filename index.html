@@ -31,6 +31,11 @@
         .paper-chip .doi { font-family: "SF Mono", Menlo, Consolas, monospace; font-size: 0.76rem; }
         .paper-chip .doi a { color: #2d5aa0; text-decoration: none; }
         .paper-chip .doi a:hover { text-decoration: underline; }
+        .paper-chip.featured { border-color: #2d5aa0; background: #f3f6fb; }
+        .paper-chip.featured .kind { color: #2d5aa0; }
+        .paper-chip .links { font-size: 0.8rem; margin-top: 0.45rem; }
+        .paper-chip .links a { color: #2d5aa0; text-decoration: none; font-weight: 600; }
+        .paper-chip .links a:hover { text-decoration: underline; }
         /* Scope band */
         .scope-band { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; max-width: 78ch; margin-top: 1.5rem; padding: 1.5rem 1.75rem; background: #f5f7fa; border: 1px solid #e3e8ef; border-radius: 10px; }
         @media (max-width: 640px) { .scope-band { grid-template-columns: 1fr; gap: 1.25rem; } }
@@ -108,17 +113,28 @@
 
         <!-- Flagship papers, open access -->
         <div class="papers-strip">
-            <div class="paper-chip">
-                <div class="kind">Philosophy &middot; open access</div>
-                <h4>Relation Before Relata: A Relational-Primitivist Ontology</h4>
-                <div class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.21855483">10.5281/zenodo.21855483</a></div>
+            <div class="paper-chip featured" style="grid-column: 1 / -1;">
+                <div class="kind">New &middot; Physics &middot; open access &middot; 5 December 2026</div>
+                <h4>Generic Joint Rigidity and Local Stability</h4>
+                <div class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.24863515">10.5281/zenodo.24863515</a></div>
+                <div class="links"><a href="physics.html">Abstract on the Physics page &rarr;</a> &nbsp;&middot;&nbsp; <a href="docs/Generic_Joint_Rigidity_and_Local_Stability_Paper.pdf">Read the PDF</a> &nbsp;&middot;&nbsp; <a href="https://doi.org/10.5281/zenodo.24863515">View on Zenodo</a></div>
             </div>
             <div class="paper-chip">
                 <div class="kind">Physics &middot; open access</div>
                 <h4>A Covariant, Completely Positive Channel from an Exact Sp(3) Relational Construction</h4>
                 <div class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.21855304">10.5281/zenodo.21855304</a></div>
             </div>
-            <div class="paper-chip" style="grid-column: 1 / -1;">
+            <div class="paper-chip">
+                <div class="kind">Physics &middot; open access &middot; December 2026</div>
+                <h4>Generic Joint Rigidity and Local Stability</h4>
+                <div class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.24863515">10.5281/zenodo.24863515</a></div>
+            </div>
+            <div class="paper-chip">
+                <div class="kind">Philosophy &middot; open access</div>
+                <h4>Relation Before Relata: A Relational-Primitivist Ontology</h4>
+                <div class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.21855483">10.5281/zenodo.21855483</a></div>
+            </div>
+            <div class="paper-chip">
                 <div class="kind">Mind &middot; open access</div>
                 <h4>The Ellipse Mind Model: A Cyclical Architecture of Self-Relation</h4>
                 <div class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.22181110">10.5281/zenodo.22181110</a></div>
@@ -179,6 +195,7 @@
                 in quantum foundations and quantum information. It shows the idea is constructible and does real work.
             </p>
             <div class="doi-line">Flagship: A Covariant, Completely Positive Channel from an Exact Sp(3) Relational Construction &mdash; <a href="https://doi.org/10.5281/zenodo.21855304">10.5281/zenodo.21855304</a></div>
+            <div class="doi-line">Newest (5 December 2026): Generic Joint Rigidity and Local Stability &mdash; <a href="https://doi.org/10.5281/zenodo.24863515">10.5281/zenodo.24863515</a></div>
             <a class="go" href="physics.html">See the full arc of papers &rarr;</a>
         </div>
 
